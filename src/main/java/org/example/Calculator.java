@@ -4,6 +4,8 @@ import java.util.Scanner;
 
 public class Calculator {
     public static void main(String[] args) {
+        System.out.println("Запуск калькулятора...");
+
         Scanner sc = new Scanner(System.in);
         System.out.print("Введите первое число: ");
         double a = sc.nextDouble();
