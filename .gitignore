@@ -36,3 +36,11 @@ build/
 
 ### Mac OS ###
 .DS_Store
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# Windows
+Thumbs.db
